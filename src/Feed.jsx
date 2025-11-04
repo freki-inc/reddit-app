@@ -1,6 +1,11 @@
+import Card from './Card';
+
 const Feed = () => {
     return (
-        <div>Feed</div>
+        <div className='m-4'>
+            <Card />
+        </div>
+        
     )
 }
 

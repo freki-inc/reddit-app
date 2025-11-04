@@ -5,11 +5,15 @@ import Subreddits from './Subreddits';
 function App() {
 
   return (
-    <div className='font-(family-name:Reddit Mono)'>
+    <div>
       <NavBar />
-      <div className='flex w-screen'>
-        <Feed />
-        <Subreddits />
+      <div className='flex flex-col w-screen md:flex lg:relative'>
+        <div className='md:w-3/4'>
+          <Feed />
+        </div>
+        <div className='lg:w-1/4 lg:absolute lg:right-0'>
+          <Subreddits />
+        </div>
       </div>
     </div>
   )
